@@ -66,7 +66,8 @@ the WAN correctly, not resolving locally.
 | File | Description |
 |------|-------------|
 | `uni Project.pkt` | The Packet Tracer simulation |
-| `screenshots/` | Topology and verification captures |
+| `topologoy`             | Topology  |
+| `ping-test.png`   | Verification captures |
 
 ---
 
