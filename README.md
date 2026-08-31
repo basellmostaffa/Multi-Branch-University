@@ -16,20 +16,6 @@ segmentation, inter-VLAN routing, OSPF, and ACL-based security.
 - **ACL-based security** controlling traffic between segments
 - **Structured IP addressing** — a consistent, scalable scheme across branches
 
----
-
-## Architecture
-    Egypt (R1-EGY)              Saudi Arabia (R2-KSA)
-    172.16.0.1  ←———— WAN 172.16.0.0/30 ————→  172.16.0.2
-         │                              │
-  Core Switch                     Core Switch
-         │                              │
-
-┌─────────┼─────────┐ ┌─────────┼─────────┐
-VLAN 10 VLAN 20 VLAN 30 ... VLAN 10 VLAN 20 VLAN 30 ...
-
-
----
 
 ## VLAN Design
 
