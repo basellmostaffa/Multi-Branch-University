@@ -4,7 +4,7 @@ A two-branch enterprise network built in Cisco Packet Tracer, connecting
 university campuses in Egypt and Saudi Arabia over a WAN link — with VLAN 
 segmentation, inter-VLAN routing, OSPF, and ACL-based security.
 
-![Topology](topology.png)
+![Topology](topolgy.png)
 
 ---
 
