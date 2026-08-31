@@ -4,7 +4,7 @@ A two-branch enterprise network built in Cisco Packet Tracer, connecting
 university campuses in Egypt and Saudi Arabia over a WAN link — with VLAN 
 segmentation, inter-VLAN routing, OSPF, and ACL-based security.
 
-![Topology](screenshots/topology.png)
+![Topology](topology.png)
 
 ---
 
@@ -67,7 +67,7 @@ GigabitEthernet0/1.99 → 192.168.99.1 (Management)
 Inter-branch connectivity — ping from a Student host in Egypt to a host 
 in the KSA branch:
 
-![Ping test](screenshots/ping-test.png)
+![Ping test](ping-test.png)
 
 The `TTL=126` in the reply confirms the packet traversed two routers 
 (128 − 2) between branches — proof that OSPF is routing traffic across 
